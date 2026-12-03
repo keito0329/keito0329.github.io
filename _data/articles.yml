@@ -1,0 +1,14 @@
+# Articles written by me that are not peer-reviewed papers: conference reports,
+# invited pieces, and the like. Peer-reviewed work belongs in _publications/,
+# and writing *about* the research by other people belongs in media.yml.
+#
+# Sorted by `date` automatically, newest first, so new entries can be appended
+# anywhere in this file.
+#
+#   date : ISO date of the issue, displayed as YYYY.MM
+#   en   : text shown on /    (Markdown links are allowed)
+#   ja   : text shown on /ja/ (optional; falls back to `en`)
+
+- date: "2026-12-01"
+  en: "\"ACM RecSys 2026 Conference Report,\" [DBSJ Newsletter](https://dbsj.org/newsletter-vol-19-no-7/), Vol. 19, No. 7, Database Society of Japan (in Japanese)."
+  ja: "「ACM RecSys 2026 参加報告」[DBSJ Newsletter](https://dbsj.org/newsletter-vol-19-no-7/) Vol.19, No.7、日本データベース学会。"

@@ -79,6 +79,11 @@ author_profile: false
   {% include home/publication-list.html lang="ja" domestic=true %}
 </div>
 
+<div class="home-section" id="articles">
+  <h2 class="home-section__title">寄稿</h2>
+  {% include home/media-list.html entries=site.data.articles lang="ja" %}
+</div>
+
 <div class="home-section" id="media">
   <h2 class="home-section__title">紹介記事</h2>
   {% include home/media-list.html lang="ja" %}

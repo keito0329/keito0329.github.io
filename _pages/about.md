@@ -60,6 +60,11 @@ If anything here overlaps with what you are working on, feel free to
   {% include home/publication-list.html more=true %}
 </div>
 
+<div class="home-section" id="articles">
+  <h2 class="home-section__title">Articles</h2>
+  {% include home/media-list.html entries=site.data.articles %}
+</div>
+
 <div class="home-section" id="media">
   <h2 class="home-section__title">Media Coverage</h2>
   {% include home/media-list.html %}

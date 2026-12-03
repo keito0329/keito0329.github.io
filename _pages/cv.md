@@ -41,3 +41,8 @@ redirect_from:
   <h2 class="home-section__title">Publications</h2>
   {% include home/publication-list.html domestic=true %}
 </div>
+
+<div class="home-section" id="articles">
+  <h2 class="home-section__title">Articles</h2>
+  {% include home/media-list.html entries=site.data.articles %}
+</div>

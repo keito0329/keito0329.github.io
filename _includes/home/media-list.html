@@ -1,13 +1,16 @@
 {% comment %}
-  Renders _data/media.yml, newest first.
+  Renders a dated list of one-line prose entries, newest first. Used for
+  _data/media.yml and _data/articles.yml, which have the same shape.
 
   Parameters:
-    lang - "ja" to use the `ja` field of each entry, anything else uses `en`.
+    entries - the data file to render; defaults to site.data.media.
+    lang    - "ja" to use the `ja` field of each entry, anything else uses `en`.
 
-  Usage: {% include home/media-list.html lang="ja" %}
+  Usage: {% include home/media-list.html entries=site.data.articles lang="ja" %}
 {% endcomment %}
 
-{%- assign articles = site.data.media | sort: 'date' | reverse -%}
+{%- assign source = include.entries | default: site.data.media -%}
+{%- assign articles = source | sort: 'date' | reverse -%}
 <ul class="award-list">
   {%- for article in articles -%}
     {%- if include.lang == 'ja' -%}

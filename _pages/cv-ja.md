@@ -41,3 +41,8 @@ author_profile: false
   <h2 class="home-section__title">業績</h2>
   {% include home/publication-list.html lang="ja" domestic=true %}
 </div>
+
+<div class="home-section" id="articles">
+  <h2 class="home-section__title">寄稿</h2>
+  {% include home/media-list.html entries=site.data.articles lang="ja" %}
+</div>
