@@ -42,7 +42,11 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : # TODO: paste the profile URL once created, e.g. "https://scholar.google.com/citations?user=XXXXXXXXXXXX"
+  # Linked from both front pages, the Publications page and the structured
+  # data in _includes/seo.html. The `hl` and `oi` parameters a copied URL
+  # carries are left off: `hl` would force the Japanese interface on every
+  # visitor, and `oi` only records where the copied link came from.
+  googlescholar    : "https://scholar.google.com/citations?user=8H3qK2gAAAAJ"
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : "https://orcid.org/0009-0004-5149-1249"

@@ -114,7 +114,20 @@
       "name" : "{{ site.social.name | default: site.name }}",
       {% if site.social.alternate_name %}"alternateName" : {{ site.social.alternate_name | jsonify }},
       {% endif %}"url" : {{ seo_url | jsonify }},
-      "sameAs" : {{ site.social.links | jsonify }}
+      {%- comment %}
+        sameAs is social.links from _config.yml, plus the Google Scholar
+        profile when author.googlescholar is set. Appending it here means that
+        URL is written in one place only and still reaches the structured data
+        that search engines read, not just the links on the page.
+        `split` with a delimiter the URL cannot contain is the way to turn a
+        single string into the one-element array `concat` needs.
+      {% endcomment -%}
+      {%- assign same_as = site.social.links -%}
+      {%- if site.author.googlescholar -%}
+        {%- assign gs_link = site.author.googlescholar | split: "###" -%}
+        {%- assign same_as = same_as | concat: gs_link -%}
+      {%- endif -%}
+      "sameAs" : {{ same_as | jsonify }}
     }
   </script>
 {% endif %}
